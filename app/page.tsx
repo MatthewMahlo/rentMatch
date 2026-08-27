@@ -1,3 +1,19 @@
+import Image from "next/image";
+
+<div className="text-2xl font-bold">
+  Rent<span className="text-[#22A447]">Match</span>
+
+  <Image
+  src="/rentmatch-logo.png"
+  alt="RentMatch"
+  width={220}
+  height={80}
+  priority
+  className="h-auto w-[180px] md:w-[220px]"
+/>
+</div>
+
+
 const features = [
   {
     number: "01",
@@ -25,13 +41,13 @@ export default function Home() {
       {/* Navbar */}
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-8">
         <div className="flex items-center gap-2 text-2xl font-bold">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#22A447] text-xl text-white">
-            🏠
-          </div>
+        <div className="flex items-center gap-3">
 
-          <span>
-            Rent<span className="text-[#22A447]">Match</span>
-          </span>
+    <div className="text-2xl font-extrabold tracking-tight">
+      <span className="text-[#10231A]">Rent</span>
+      <span className="text-[#22A447]">Match</span>
+    </div>
+  </div>
         </div>
 
         <div className="hidden items-center gap-8 md:flex">
