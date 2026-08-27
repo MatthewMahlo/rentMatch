@@ -9,7 +9,7 @@ import Image from "next/image";
   width={220}
   height={80}
   priority
-  className="h-auto w-[180px] md:w-[220px]"
+  className="h-auto w-45 md:w-55"
 />
 </div>
 
@@ -114,7 +114,7 @@ export default function Home() {
         <div className="relative mx-auto w-full max-w-md">
           <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-[#EAF6ED]" />
 
-          <div className="relative overflow-hidden rounded-[2rem] border border-gray-100 bg-white p-3 shadow-2xl">
+          <div className="relative overflow-hidden rounded-4xl border border-gray-100 bg-white p-3 shadow-2xl">
             <div className="relative h-[420px] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-gray-200 via-gray-300 to-gray-400">
               <div className="absolute inset-0 flex items-center justify-center text-8xl">
                 🏡
